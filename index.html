@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merged Capstone Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <h1>MyPortfolio</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#todo">To-Do</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="menu-btn">☰</button>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <h2>Full Stack Capstone Project</h2>
+
+            <p>
+                Combined implementation of Portfolio,
+                To-Do App, Product Listing,
+                Performance Optimization and Responsive Design.
+            </p>
+
+            <button onclick="showMessage()">
+                Explore Project
+            </button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png"
+                alt="Developer"
+                loading="lazy">
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a web developer skilled in HTML, CSS and JavaScript.
+            This project demonstrates frontend development,
+            responsive design and local storage integration.
+        </p>
+
+    </section>
+    <!-- Services Section -->
+
+<section class="services" id="services">
+
+    <h2>Services</h2>
+
+    <div class="service-container">
+
+        <div class="card">
+
+            <h3>Web Design</h3>
+
+            <p>
+                Modern and responsive website designs
+                using HTML and CSS.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Frontend Development</h3>
+
+            <p>
+                Interactive web applications using
+                JavaScript and responsive layouts.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Performance Optimization</h3>
+
+            <p>
+                Fast loading websites with optimized CSS,
+                JavaScript and lazy loaded images.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- To-Do Section -->
+    <section class="todo-section" id="todo">
+
+        <h2>To-Do App</h2>
+
+        <div class="todo-container">
+
+            <input type="text"
+                id="taskInput"
+                placeholder="Enter task">
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </section>
+
+    <!-- Product Section -->
+    <section class="products-section" id="products">
+
+        <h2>Products</h2>
+
+        <!-- Filter + Sort -->
+        <div class="controls">
+
+            <select id="filterCategory">
+
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="fashion">Fashion</option>
+
+            </select>
+
+            <select id="sortPrice">
+
+                <option value="default">Sort By</option>
+                <option value="low">Price Low to High</option>
+                <option value="high">Price High to Low</option>
+
+            </select>
+
+            <button onclick="displayProducts()">
+                Apply
+            </button>
+
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+
+            <input type="text"
+                placeholder="Enter Name"
+                required>
+
+            <input type="email"
+                placeholder="Enter Email"
+                required>
+
+            <textarea placeholder="Message"></textarea>
+
+            <button type="submit">
+                Send
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Final Merged Capstone Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

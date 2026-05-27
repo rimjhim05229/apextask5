@@ -1,0 +1,267 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.6;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0b5d5d;
+    color:white;
+    padding:15px 30px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+#menu-btn{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:25px;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    min-height:90vh;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h2{
+    font-size:45px;
+    color:#0b5d5d;
+}
+
+.hero-text p{
+    margin:20px 0;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    background:#0b5d5d;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.hero-image img{
+    width:350px;
+    max-width:100%;
+}
+
+/* About */
+
+.about{
+    padding:60px 20px;
+    text-align:center;
+    background:white;
+}
+/* Services Section */
+
+.services{
+    padding:60px 20px;
+    text-align:center;
+    background:#f9f9f9;
+}
+
+.service-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0b5d5d;
+    margin-bottom:10px;
+}
+
+/* To-Do */
+
+.todo-section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.todo-container{
+    margin-top:20px;
+}
+
+.todo-container input{
+    padding:10px;
+    width:250px;
+}
+
+.todo-container button{
+    padding:10px 20px;
+    background:#0b5d5d;
+    color:white;
+    border:none;
+}
+
+#taskList{
+    list-style:none;
+    margin-top:20px;
+}
+
+#taskList li{
+    background:white;
+    margin:10px auto;
+    width:300px;
+    padding:10px;
+    border-radius:5px;
+}
+
+/* Products */
+
+.products-section{
+    padding:60px 20px;
+    text-align:center;
+    background:white;
+}
+
+.controls{
+    margin:20px 0;
+}
+
+.controls select,
+.controls button{
+    padding:10px;
+    margin:5px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.product-card{
+    background:#f9f9f9;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* Contact */
+
+.contact{
+    padding:60px 20px;
+    text-align:center;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    margin:10px 0;
+    padding:12px;
+}
+
+form button{
+    padding:12px;
+    border:none;
+    background:#0b5d5d;
+    color:white;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0b5d5d;
+    color:white;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .nav-links{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:70px;
+        right:0;
+        background:#0b5d5d;
+        width:200px;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    #menu-btn{
+        display:block;
+    }
+
+    .hero{
+        text-align:center;
+    }
+
+    .hero-text h2{
+        font-size:32px;
+    }
+}
